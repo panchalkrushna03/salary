@@ -1,0 +1,12 @@
+data:
+  raw_data_path: data/raw/data.csv
+  processed_data_path: data/processed/encoded.csv
+  split_data_path: data/split/
+
+model:
+  model_path: models/model.pkl
+
+target_column: salary
+
+test_size: 0.2
+random_state: 42
